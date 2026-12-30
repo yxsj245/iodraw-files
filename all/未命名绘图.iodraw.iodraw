@@ -19,6 +19,15 @@
         <mxCell id="2f0IgUm01ErH3isfVekM-7" value="统一网关" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="370" y="440" width="120" height="80" as="geometry" />
         </mxCell>
+        <mxCell id="2f0IgUm01ErH3isfVekM-9" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1" source="2f0IgUm01ErH3isfVekM-7">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="490" y="530" as="sourcePoint" />
+            <mxPoint x="560.7106781186548" y="480" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="2f0IgUm01ErH3isfVekM-10" value="" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="560" y="440" width="120" height="80" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
