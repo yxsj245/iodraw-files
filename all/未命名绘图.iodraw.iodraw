@@ -10,13 +10,10 @@
         <mxCell id="2f0IgUm01ErH3isfVekM-4" value="模型服务B" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="110" y="480" width="120" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="2f0IgUm01ErH3isfVekM-5" value="" style="endArrow=classic;startArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+        <mxCell id="2f0IgUm01ErH3isfVekM-6" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
           <mxGeometry width="50" height="50" relative="1" as="geometry">
-            <mxPoint x="390" y="480" as="sourcePoint" />
-            <mxPoint x="440" y="430" as="targetPoint" />
-            <Array as="points">
-              <mxPoint x="250" y="450" />
-            </Array>
+            <mxPoint x="270" y="500" as="sourcePoint" />
+            <mxPoint x="380" y="500" as="targetPoint" />
           </mxGeometry>
         </mxCell>
       </root>
